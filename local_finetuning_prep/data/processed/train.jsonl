@@ -1,0 +1,4 @@
+{"messages": [{"role": "user", "content": "Why is dataset validation important?"}, {"role": "assistant", "content": "Validation catches malformed examples, missing fields, duplicates, and other quality problems before training."}]}
+{"messages": [{"role": "user", "content": "What is supervised fine-tuning?"}, {"role": "assistant", "content": "Supervised fine-tuning trains a model on curated input-output examples so it learns a desired response pattern."}]}
+{"messages": [{"role": "user", "content": "What is cosine similarity?"}, {"role": "assistant", "content": "Cosine similarity measures the angle between vectors and is commonly used to estimate how similar two embeddings are."}]}
+{"messages": [{"role": "user", "content": "What is retrieval augmented generation?"}, {"role": "assistant", "content": "RAG retrieves relevant external information and supplies it to a language model as context before generation."}]}

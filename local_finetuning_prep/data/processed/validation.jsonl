@@ -1,0 +1,1 @@
+{"messages": [{"role": "user", "content": "Give a simple definition of vector embeddings."}, {"role": "assistant", "content": "Embeddings represent text as numerical vectors so semantically related content can be compared computationally."}]}

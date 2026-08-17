@@ -1,0 +1,17 @@
+{
+  "examples": 5,
+  "dropped_duplicates_or_empty": 0,
+  "validation_errors": 0,
+  "warnings": 0,
+  "average_characters": 148.2,
+  "max_characters": 158,
+  "estimated_total_tokens": 186,
+  "estimated_average_tokens": 37.2,
+  "format": "chat SFT JSONL",
+  "input_examples": 5,
+  "accepted_examples": 5,
+  "rejected_examples": 0,
+  "train_examples": 4,
+  "validation_examples": 1,
+  "rejected_records": []
+}

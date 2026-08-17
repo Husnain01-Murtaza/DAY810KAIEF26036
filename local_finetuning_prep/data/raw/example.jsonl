@@ -1,0 +1,5 @@
+{"instruction":"What is retrieval augmented generation?","output":"RAG retrieves relevant external information and supplies it to a language model as context before generation."}
+{"instruction":"Why is dataset validation important?","output":"Validation catches malformed examples, missing fields, duplicates, and other quality problems before training."}
+{"instruction":"What is supervised fine-tuning?","output":"Supervised fine-tuning trains a model on curated input-output examples so it learns a desired response pattern."}
+{"instruction":"Give a simple definition of vector embeddings.","output":"Embeddings represent text as numerical vectors so semantically related content can be compared computationally."}
+{"instruction":"What is cosine similarity?","output":"Cosine similarity measures the angle between vectors and is commonly used to estimate how similar two embeddings are."}
